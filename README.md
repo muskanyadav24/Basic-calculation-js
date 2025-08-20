@@ -19,8 +19,10 @@ A simple project to perform **basic mathematical calculations** using HTML, CSS,
 
 Here’s how the calculator looks:
 
-<img width="331" height="181" alt="image"  src="https://github.com/user-attachments/assets/1b1ae591-1aeb-49ef-8792-aa1931d8fe7b" /> <br> <br>
-<img width="236" height="376" alt="image" src="https://github.com/user-attachments/assets/1b213fb1-23cc-49b4-b1e3-f22d0d89a209" />
+<img width="959" height="178" alt="image" src="https://github.com/user-attachments/assets/f4bd8187-75e8-4ed6-86d7-8b6ea6854695" />
+ <br> <br>
+<img width="959" height="377" alt="image" src="https://github.com/user-attachments/assets/e7879edf-1fab-4c7b-8c87-c5aca7dff506" />
+
 
 
 
